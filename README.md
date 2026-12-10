@@ -103,3 +103,7 @@ webapp/                index.html, static/app.css, static/app.js
 docs/architecture.svg
 run.sh                 туннель Cloudflare + запуск
 ```
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
