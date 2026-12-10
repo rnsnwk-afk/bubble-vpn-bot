@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1280px; height: 720px; background: #dceeff; font-family: Inter, sans-serif; overflow: hidden; position: relative; }
+  .strip { height: 56px; background: #000; color: #fff; display: flex; align-items: center; gap: 28px; padding: 0 24px;
+           font: 800 20px Inter; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  .strip i { color: #ffd731; font-style: normal; }
+  .ribbon { position: absolute; left: -60px; top: 150px; }
+  h1 { position: absolute; left: 64px; top: 170px; font: 400 196px/0.8 'Dela Gothic One', sans-serif; color: #000; letter-spacing: -.02em; }
+  .tags { position: absolute; left: 64px; bottom: 64px; display: flex; gap: 14px; }
+  .pill { border: 2px solid #000; border-radius: 999px; padding: 16px 28px; font: 800 24px Inter; text-transform: uppercase;
+          letter-spacing: .04em; background: #fff; }
+  .pill.dark { background: #000; color: #fff; }
+  .sticker { position: absolute; border: 2px solid #000; display: grid; place-items: center; }
+  .s1 { right: 110px; top: 110px; width: 150px; height: 150px; border-radius: 40px; background: #ffd731; transform: rotate(12deg); }
+  .s2 { right: 290px; top: 96px; width: 96px; height: 96px; border-radius: 30px; background: #e9ccff; transform: rotate(-10deg); }
+  .s3 { right: 120px; top: 330px; width: 120px; height: 120px; border-radius: 50%; background: #55db9c; }
+  .on { position: absolute; right: 80px; bottom: 70px; background: #fb4903; color: #fff; border: 2px solid #000; border-radius: 999px;
+        padding: 18px 34px; font: 800 30px Inter; transform: rotate(-8deg); letter-spacing: .04em; }
+  svg.i { width: 56%; height: 56%; fill: none; stroke: #000; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+</style></head>
+<body>
+  <div class="strip">Без логов <i>✦</i> Без лимита скорости <i>✦</i> VLESS Reality <i>✦</i> Подключение в один тап <i>✦</i> Stars · СБП · крипта <i>✦</i> Без логов</div>
+  <svg class="ribbon" width="1400" height="420" viewBox="0 0 1400 420">
+    <path d="M0 300 C 260 40, 520 40, 700 210 S 1120 400, 1400 120" stroke="#000" stroke-width="118" fill="none"/>
+    <path d="M0 300 C 260 40, 520 40, 700 210 S 1120 400, 1400 120" stroke="#4da2ff" stroke-width="114" fill="none"/>
+    <path d="M0 300 C 260 40, 520 40, 700 210 S 1120 400, 1400 120" stroke="#9fcbff" stroke-width="14" fill="none" transform="translate(0,-28)"/>
+  </svg>
+  <h1>BUBBLE<br>VPN</h1>
+  <div class="sticker s1"><svg class="i" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+  <div class="sticker s2"><svg class="i" viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div>
+  <div class="sticker s3"><svg class="i" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+  <div class="tags"><span class="pill dark">3 дня бесплатно</span><span class="pill">от 99 ★ в месяц</span></div>
+  <div class="on">VPN ВКЛ</div>
+</body></html>
