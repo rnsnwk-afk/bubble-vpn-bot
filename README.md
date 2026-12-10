@@ -8,9 +8,9 @@
 
 </div>
 
-<p align="center"><a href="https://t.me/TrackerCunemu_bot"><img src="https://img.shields.io/badge/Живое_демо-@TrackerCunemu__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><a href="https://t.me/BubbleVpnAppBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleVpnAppBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
 
-<p align="center"><b>Попробовать:</b> <a href="https://t.me/TrackerCunemu_bot">@TrackerCunemu_bot</a>. Нажми «Старт», затем кнопку меню: откроется Mini App. Оплата в демо-режиме, звёзды не списываются, ключ VPN тестовый.</p>
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleVpnAppBot">@BubbleVpnAppBot</a>. Нажми «Старт», затем кнопку меню: откроется Mini App. Оплата в демо-режиме, звёзды не списываются, ключ VPN тестовый.</p>
 
 <p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
 
