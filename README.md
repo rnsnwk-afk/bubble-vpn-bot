@@ -34,7 +34,7 @@
 
 ![Архитектура](docs/architecture.svg)
 
-## Mini App
+## <a><img src="docs/readme/phone.svg" width="35" alt="" align="absmiddle"></a>Mini App
 
 Дизайн собран по системе «Slush» (design.md): пастельная «бумага», контуры 1px, кнопки-пилюли, шесть цветов-стикеров, сжатый заголовочный шрифт. Градиентов и теней нет: глубину дают цветовые полосы и обводки.
 
@@ -101,7 +101,7 @@ python -m unittest -v tests.test_vpn   # 16 тестов: initData, продле
 python -m tests.preview preview/       # скриншоты Mini App
 ```
 
-## Структура
+## <a><img src="docs/readme/folder.svg" width="35" alt="" align="absmiddle"></a>Структура
 
 ```
 bot/
