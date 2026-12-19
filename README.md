@@ -1,24 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Bubble VPN — VPN по подписке в Telegram">
+  </picture>
+</p>
 
-# Bubble VPN
+<p align="center">
+  <a href="https://t.me/BubbleVpnAppBot"><img src="docs/readme/demo-mint.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**VPN-сервис в Telegram: подписки за Stars, Mini App с плавными анимациями, выдача ключей VLESS.**
+<p align="center"><strong>VPN-сервис в Telegram: подписки за Stars, Mini App с плавными анимациями, выдача ключей VLESS.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-vpn-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-vpn-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/BubbleVpnAppBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleVpnAppBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · Mini App · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleVpnAppBot">@BubbleVpnAppBot</a>. Нажми «Старт», затем кнопку меню: откроется Mini App. Оплата в демо-режиме, звёзды не списываются, ключ VPN тестовый.</p>
 
-<p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
-
-## Скриншоты
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Скриншоты
 
 <p align="center"><img src="docs/screens.png" width="100%" alt="Mini App"></p>
 
-## Описание
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Продажа VPN-подписок прямо в Telegram. Пользователь открывает приложение кнопкой в боте, берёт пробный период или платит (Stars, СБП, крипта) и подключает устройство в один тап. Ключи создаются в панели **3x-ui** (VLESS Reality).
 
@@ -50,7 +52,7 @@
 
 Скриншоты всех экранов рендерятся командой `python -m tests.preview preview/` (headless Chromium, Telegram для этого не нужен).
 
-## Безопасность
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Безопасность
 
 - **Telegram initData.** Каждый запрос API подписан Telegram: бот проверяет HMAC-SHA256 и свежесть. `user_id` берётся только из подписанных данных, поэтому чужие заказы и чужую подписку не увидеть и не оплатить (покрыто тестами).
 - **Оплата применяется ровно один раз.** Отметка «оплачено» и продление подписки идут одной транзакцией (`applied=1`). Повторные уведомления ничего не меняют.
@@ -61,7 +63,9 @@
 - **Пробный период** выдаётся один раз на пользователя и только тем, у кого ещё не было подписки.
 - **API.** Заголовки `nosniff` и `no-store`, ограничение размера тела запроса, лимит заказов в час.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -82,7 +86,7 @@ cp .env.example .env        # BOT_TOKEN, ADMIN_IDS
 
 Бот использует `POST /panel/api/clients/add`, `POST /panel/api/clients/update/{email}`, `GET /panel/api/clients/traffic/{email}` и `GET /panel/api/clients/subLinks/{subId}`. Клиент называется `tg<telegram id>` и получает `tgId`, лимит устройств (`limitIp`), трафик и срок.
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_vpn   # 16 тестов: initData, продление, Stars, 3x-ui (фейковый сервер), изоляция API
@@ -104,6 +108,17 @@ docs/architecture.svg
 run.sh                 туннель Cloudflare + запуск
 ```
 
+<details>
+<summary>Баннер проекта</summary>
+
+<p align="center"><img src="docs/banner.png" width="720" alt="Bubble VPN"></p>
+
+</details>
+
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/bubble-vpn-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-vpn-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
